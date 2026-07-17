@@ -1,0 +1,1 @@
+# analiza-spolek-watchlist
